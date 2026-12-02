@@ -1,0 +1,16 @@
+{
+  "compiler": "g++ -O3 -std=c++17",
+  "results": [
+    {"N": 1024, "M": 256, "direct_us": 819.60, "overlap_save_us": 614.40, "speedup": 1.334, "fft_throughput_msps": 1.667, "max_abs_error": 1.019e-12},
+    {"N": 4096, "M": 256, "direct_us": 973.70, "overlap_save_us": 652.90, "speedup": 1.491, "fft_throughput_msps": 6.274, "max_abs_error": 1.432e-12},
+    {"N": 16384, "M": 256, "direct_us": 2781.50, "overlap_save_us": 2319.90, "speedup": 1.199, "fft_throughput_msps": 7.062, "max_abs_error": 1.157e-12},
+    {"N": 65536, "M": 256, "direct_us": 11912.00, "overlap_save_us": 9091.80, "speedup": 1.310, "fft_throughput_msps": 7.208, "max_abs_error": 1.325e-12},
+    {"N": 1024, "M": 1024, "direct_us": 676.70, "overlap_save_us": 582.60, "speedup": 1.162, "fft_throughput_msps": 1.758, "max_abs_error": 5.487e-12},
+    {"N": 4096, "M": 1024, "direct_us": 2763.80, "overlap_save_us": 1087.40, "speedup": 2.542, "fft_throughput_msps": 3.767, "max_abs_error": 6.476e-12},
+    {"N": 16384, "M": 1024, "direct_us": 11377.80, "overlap_save_us": 3065.70, "speedup": 3.711, "fft_throughput_msps": 5.344, "max_abs_error": 7.468e-12},
+    {"N": 65536, "M": 1024, "direct_us": 45833.80, "overlap_save_us": 11314.30, "speedup": 4.051, "fft_throughput_msps": 5.792, "max_abs_error": 7.191e-12},
+    {"N": 4096, "M": 4096, "direct_us": 11101.80, "overlap_save_us": 2655.30, "speedup": 4.181, "fft_throughput_msps": 1.543, "max_abs_error": 5.999e-11},
+    {"N": 16384, "M": 4096, "direct_us": 47178.80, "overlap_save_us": 5054.80, "speedup": 9.333, "fft_throughput_msps": 3.241, "max_abs_error": 6.015e-11},
+    {"N": 65536, "M": 4096, "direct_us": 186595.20, "overlap_save_us": 14345.60, "speedup": 13.007, "fft_throughput_msps": 4.568, "max_abs_error": 7.368e-11}
+  ]
+}
